@@ -1,0 +1,23 @@
+{
+  "name": "irk-auto",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/itsmeeep/irk-auto#readme",
+  "bugs": {
+    "url": "https://github.com/itsmeeep/irk-auto/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/itsmeeep/irk-auto.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "fs": "^0.0.1-security"
+  }
+}
